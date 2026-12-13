@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 36 880 240" width="880" height="240" role="img" aria-labelledby="ttl">
+<title id="ttl">Three repositories, each with the problem it takes on and the guardrail that makes it safe to trust: experiments that commit what would count against them before the run, a claim check on career copy, and a rough first draft of each game that we play and refine together.</title>
+<style>
+  text { font-family: Inter, system-ui, -apple-system, sans-serif; }
+  .bg { fill: oklch(0.992 0 0); }             /* --background */
+  .t { fill: #222222; }                       /* --foreground */
+  .s { fill: #6d6d6d; }                       /* --subtle-foreground */
+  .card { fill: oklch(1 0 0); stroke: oklch(0.922 0 0); }   /* --card, --input */
+  .tint { fill: oklch(0.96 0.03 115); }
+  .rule { stroke: oklch(0.52 0.08 115); stroke-width: 3; fill: none; }
+  .lbl { font-size: 14px; font-weight: 500; }
+  .body { font-size: 14px; }
+  .small { font-size: 12px; }
+</style>
+<rect x="0" y="36" width="880" height="240" rx="10" class="bg"/>
+
+<!-- cleanroom-researcher -->
+<rect x="16" y="52" width="272" height="208" rx="8" class="card"/>
+<text x="32" y="80" class="t lbl">cleanroom-researcher</text>
+<text x="32" y="104" class="s small">The problem</text>
+<text x="32" y="124" class="t body">Experiments on AI tools</text>
+<text x="32" y="144" class="t body">have to be repeatable.</text>
+<rect x="28" y="164" width="248" height="80" rx="6" class="tint"/>
+<path d="M34 165.5H270" class="rule"/>
+<text x="40" y="188" class="s small">The guardrail</text>
+<text x="40" y="208" class="t body">What would count against it</text>
+<text x="40" y="228" class="t body">is committed before the run.</text>
+
+<!-- career-track-record -->
+<rect x="304" y="52" width="272" height="208" rx="8" class="card"/>
+<text x="320" y="80" class="t lbl">career-track-record</text>
+<text x="320" y="104" class="s small">The problem</text>
+<text x="320" y="124" class="t body">Career copy you send can</text>
+<text x="320" y="144" class="t body">carry claims you never approved.</text>
+<rect x="316" y="164" width="248" height="80" rx="6" class="tint"/>
+<path d="M322 165.5H558" class="rule"/>
+<text x="328" y="188" class="s small">The guardrail</text>
+<text x="328" y="208" class="t body">A claim check flags any</text>
+<text x="328" y="228" class="t body">sentence you never approved.</text>
+
+<!-- kidzone -->
+<rect x="592" y="52" width="272" height="208" rx="8" class="card"/>
+<text x="608" y="80" class="t lbl">kidzone</text>
+<text x="608" y="104" class="s small">The problem</text>
+<text x="608" y="124" class="t body">Young designers dream up</text>
+<text x="608" y="144" class="t body">browser games that need building.</text>
+<rect x="604" y="164" width="248" height="80" rx="6" class="tint"/>
+<path d="M610 165.5H846" class="rule"/>
+<text x="616" y="188" class="s small">The guardrail</text>
+<text x="616" y="208" class="t body">We play the rough first draft</text>
+<text x="616" y="228" class="t body">and refine it together.</text>
+
+</svg>
