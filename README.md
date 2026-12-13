@@ -2,6 +2,8 @@
 
 I build applied AI and the agent platforms other engineers ship on.
 
+![Three cards, one per project: cleanroom-researcher, career-track-record and kidzone, each with the problem it takes on and the guardrail that makes it safe to trust.](docs/readme-visual.svg)
+
 I'm a Staff Software Engineer in applied AI and agent platforms. I spent nine years at [AdRoll](https://jose.io/work/adroll). In the last stretch I brought LLM agents into how our engineers work and into our design system. I owned the safety and governance layer of our engineering agent, and shipped a kill switch for its writes ten days after it could open pull requests. In our shared agent-skills repo I wrote the rule that no skill merges without a documented eval.
 
 ## Projects
