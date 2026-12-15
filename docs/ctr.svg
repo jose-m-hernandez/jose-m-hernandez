@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 660" width="880" height="660" role="img" aria-labelledby="ttl">
+<title id="ttl">An invented example: you wrote 'Trained 4 new hires', the AI draft adds 'Led a team of 12', which you never approved. Approve it or cut it.</title>
+<style>text{font-family:Inter,system-ui,-apple-system,sans-serif;fill:#222}.s{fill:#6d6d6d}.b{font-weight:700}.c{text-anchor:middle}</style>
+<rect width="880" height="660" rx="10" fill="#fcfcfc"/>
+<text x="90" y="62" font-size="36" class="s">You wrote</text>
+<rect x="90" y="80" width="700" height="100" rx="14" fill="#ffffff" stroke="#dddddd" stroke-width="3"/>
+<text x="440" y="146" font-size="50" class="c">Trained 4 new hires</text>
+<text x="90" y="250" font-size="36" class="s">The AI draft adds</text>
+<rect x="90" y="268" width="700" height="100" rx="14" fill="#fff4e0" stroke="#c2700a" stroke-width="3" stroke-dasharray="12 10"/>
+<text x="440" y="336" font-size="54" class="b c">Led a team of 12</text>
+<text x="440" y="476" font-size="62" class="b c">You never approved that.</text>
+<text x="440" y="558" font-size="44" class="c">Approve it or cut it.</text>
+<text x="440" y="628" font-size="28" class="s c">An invented example.</text>
+</svg>
